@@ -1,0 +1,20 @@
+{
+  "name": "eciespy",
+  "package": "eciespy",
+  "version": "1.0.0",
+  "title": "مكتبة eciespy — مكتبة ecies للغة APL للغة APL",
+  "description": "مكتبة ecies للغة APL. كلمات عربية للغة APL تلف حزمة ecies.",
+  "entry": "eciespy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "eciespy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "eciespy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-eciespy"
+}
